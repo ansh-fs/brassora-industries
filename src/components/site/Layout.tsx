@@ -5,6 +5,7 @@ import { SITE, ADDRESS_LINE, MAPS_URL, waLink } from "@/lib/site";
 import { CATEGORIES } from "@/lib/products";
 import { useBasket } from "@/lib/basket";
 import { SocialLinks } from "./Social";
+import brassoraLogo from "@/assets/brassora-logo.png.asset.json";
 
 const NAV = [
   { to: "/products", label: "Products" },
@@ -17,9 +18,14 @@ const NAV = [
 
 export function Logo() {
   return (
-    <Link to="/" className="flex flex-col leading-none" aria-label="Brassora Industries home">
-      <span className="font-serif text-2xl font-semibold tracking-wide text-foreground">BRASSORA</span>
-      <span className="text-[0.6rem] tracking-[0.42em] text-gold">INDUSTRIES · MORADABAD</span>
+    <Link to="/" className="flex shrink-0 items-center" aria-label="Brassora Industries home">
+      <img
+        src={brassoraLogo.url}
+        alt="Brassora Industries"
+        width={180}
+        height={48}
+        className="h-10 w-36 object-contain object-left sm:w-44"
+      />
     </Link>
   );
 }
