@@ -61,7 +61,7 @@ export function SiteHeader() {
               <span className="rounded-full bg-accent px-1.5 text-xs font-semibold text-accent-foreground">{items.length}</span>
             )}
           </Link>
-          <Link to="/wholesale" hash="rfq" className="hidden h-10 items-center rounded-sm bg-primary px-4 text-sm font-medium text-primary-foreground hover:bg-primary/90 md:inline-flex">
+          <Link to="/wholesale" hash="rfq" className="hidden h-10 items-center rounded-sm bg-accent px-4 text-sm font-medium text-accent-foreground hover:bg-accent/90 md:inline-flex">
             Get Quote
           </Link>
           <button className="inline-flex h-10 w-10 items-center justify-center lg:hidden" onClick={() => setOpen(!open)} aria-label="Menu" aria-expanded={open}>
@@ -77,7 +77,7 @@ export function SiteHeader() {
                 {n.label}
               </Link>
             ))}
-            <Link to="/wholesale" hash="rfq" onClick={() => setOpen(false)} className="mt-4 rounded-sm bg-primary py-3 text-center text-primary-foreground">
+            <Link to="/wholesale" hash="rfq" onClick={() => setOpen(false)} className="mt-4 rounded-sm bg-accent py-3 text-center text-accent-foreground">
               Get Wholesale Quote
             </Link>
           </div>
